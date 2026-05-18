@@ -4,7 +4,7 @@ import { Banner } from '@/components';
 import { useState, useEffect, useRef } from 'react';
 import Image from 'next/image';
 
-import { CreatorCard } from '@/components';
+import { CreatorCard, NFTCard } from '@/components';
 import images from '@/assets';
 import { makeId } from '@/utils/MakeId';
 import { useTheme } from 'next-themes';
@@ -115,6 +115,27 @@ const Home = () => {
               </div>
             </>
           )}
+        </div>
+        <div className='mt-10'>
+          <div className='flexBetween mx-4 xs:mx-0 minlg:mx-8 sm:flex-col sm:items-start'>
+            <h1 className='font-poppins dark:text-white text-nft-black-1 text-2xl minlg:text-4xl font-semibold xs:ml-0 sm:mb-4 flex-1'>
+              Hot Bids
+            </h1>
+            <div>Search bar</div>
+          </div>
+          <div className='mt-3 w-full flex-wrap justify-start md:justify-center'>
+            {[1, 2, 3, 4, 5, 6, 7, 8, 9, 10].map((elem, i) => {
+              return (
+                <NFTCard
+                  key={`nft-${i}`}
+                  nft={{ i, name: `Nifty NFT ${i}` }}
+                  seller={formattedName}
+                  owner={formattedName}
+                  description='Cool NFT on Sale'
+                />
+              );
+            })}
+          </div>
         </div>
       </div>
     </div>
