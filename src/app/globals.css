@@ -3,27 +3,27 @@
 @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@100;200;300;400;500;600;700;800;900&display=swap');
 
 /* 2. Modern Tailwind v4 Engine Initiation */
-@import "tailwindcss";
+@import 'tailwindcss';
 
 /* 3. Theme Configuration Variables */
 @theme {
   --color-regal-blue: #243c5a;
-  --color-nft-dark: #24252D;
-  --color-nft-gray-1: #E3E1E3;
+  --color-nft-dark: #24252d;
+  --color-nft-gray-1: #e3e1e3;
   --color-nft-gray-2: #888888;
-  --color-nft-gray-3: #4F4F4F;
-  --color-nft-black-1: #2D2E36;
-  --color-nft-black-2: #1B1A21;
-  --color-nft-black-3: #2A2D3A;
-  --color-nft-black-4: #24252D;
-  --color-nft-red-violet: #DA18A3;
+  --color-nft-gray-3: #4f4f4f;
+  --color-nft-black-1: #2d2e36;
+  --color-nft-black-2: #1b1a21;
+  --color-nft-black-3: #2a2d3a;
+  --color-nft-black-4: #24252d;
+  --color-nft-red-violet: #da18a3;
   --color-file-active: #2196f3;
   --color-file-accept: #00e676;
   --color-file-reject: #ff1744;
   --color-overlay-black: rgba(0, 0, 0, 0.8);
 
   --spacing-65: 65px;
-  
+
   --width-215: 215px;
   --width-357: 357px;
   --width-557: 557px;
@@ -46,7 +46,7 @@
   --z-index--5: -5;
   --z-index-0: 0;
 
-  --font-poppins: "Poppins", sans-serif;
+  --font-poppins: 'Poppins', sans-serif;
 
   /*
   --breakpoint-lg: 1800px;
@@ -67,114 +67,120 @@
 
 /* 4. Custom Utility Classes from your Tutorial */
 .nft-gradient {
-   background: linear-gradient(101.12deg, #EB1484 27.35%, #C91CC3 99.99%, #C81CC5 100%, #C81CC5 100%);
+  background: linear-gradient(
+    101.12deg,
+    #eb1484 27.35%,
+    #c91cc3 99.99%,
+    #c81cc5 100%,
+    #c81cc5 100%
+  );
 }
 
 .white-bg {
-    background: rgba(255, 255, 255, 0.2);
+  background: rgba(255, 255, 255, 0.2);
 }
 
 .nav-h {
-    height: calc(100vh - 66px);
+  height: calc(100vh - 66px);
 }
 
 /* Hide scrollbar for Chrome, Safari and Opera */
 .no-scrollbar::-webkit-scrollbar {
-    display: none;
+  display: none;
 }
 
 /* Hide scrollbar for IE, Edge and Firefox */
 .no-scrollbar {
-    scroll-behavior: smooth;
-    -ms-overflow-style: none;  /* IE and Edge */
-    scrollbar-width: none;  /* Firefox */
+  scroll-behavior: smooth;
+  -ms-overflow-style: none; /* IE and Edge */
+  scrollbar-width: none; /* Firefox */
 }
 
 .checkbox {
-    opacity: 0;
-    position: absolute;
+  opacity: 0;
+  position: absolute;
 }
-  
+
 .label {
-    transform: scale(1.5);
+  transform: scale(1.5);
 }
-  
+
 .ball {
-    top: 2px;
-    left: 2px;
-    transition: transform 0.2s linear;
+  top: 2px;
+  left: 2px;
+  transition: transform 0.2s linear;
 }
-  
+
 /* Target the element after the label */
-.checkbox:checked + .label .ball{
-    transform: translateX(16px);
+.checkbox:checked + .label .ball {
+  transform: translateX(16px);
 }
-  
+
 .fa-moon {
-    color: pink;
-    font-size: 9px;
+  color: pink;
+  font-size: 9px;
 }
-  
+
 .fa-sun {
-    color: yellow;
-    font-size: 9px;
+  color: yellow;
+  font-size: 9px;
 }
 
 .animated {
-    -webkit-animation-duration: 1s;
-    animation-duration: 1s;
-    -webkit-animation-fill-mode: both;
-    animation-fill-mode: both;
-    -webkit-animation-duration: 500ms;
-    animation-duration: 500ms;
+  -webkit-animation-duration: 1s;
+  animation-duration: 1s;
+  -webkit-animation-fill-mode: both;
+  animation-fill-mode: both;
+  -webkit-animation-duration: 500ms;
+  animation-duration: 500ms;
 }
 
 .fadeIn {
-    -webkit-animation-name: fadeIn;
-    animation-name: fadeIn;
+  -webkit-animation-name: fadeIn;
+  animation-name: fadeIn;
 }
 
 .flexCenter {
-    display: flex;
-    justify-content: center;
-    align-items: center;
+  display: flex;
+  justify-content: center;
+  align-items: center;
 }
 
 .flexBetween {
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
 }
 
 .flexStart {
-    display: flex;
-    justify-content: flex-start;
-    align-items: flex-start;
+  display: flex;
+  justify-content: flex-start;
+  align-items: flex-start;
 }
 
 .flexStartCenter {
-    display: flex;
-    justify-content: flex-start;
-    align-items: center;
+  display: flex;
+  justify-content: flex-start;
+  align-items: center;
 }
 
 .flexBetweenStart {
-    display: flex;
-    justify-content: space-between;
-    align-items: flex-start;
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
 }
 
 .flexCenterStart {
-    display: flex;
-    justify-content: center;
-    align-items: flex-start;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
 }
 
 @keyframes fadeIn {
-    from {
-        opacity: 0;
-    }
-    to {
-        opacity: 1;
-    }
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
 }
