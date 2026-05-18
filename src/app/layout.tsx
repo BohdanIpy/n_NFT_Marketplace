@@ -36,7 +36,9 @@ export default function RootLayout({
         <ThemeProvider attribute="class">
           <div className="dark:bg-nft-dark bg-white min-h-screen">
             <Navbar />
-            {children}
+              <div className='pt-65'>
+                {children}
+              </div>
             <Footer />
           </div>
           <Script src="https://kit.fontawesome.com/533ddff398.js" crossOrigin="anonymous"/>
